@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>e0578cac-8352-441b-98e1-578f57862ad4</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Repositories\AccountRepository - Copy.cs" />
+    <Compile Remove="Repositories\AccountRepository.cs" />
+    <Compile Remove="Repositories\CustomerRepository - Copy.cs" />
+    <Compile Remove="Repositories\CustomerRepository.cs" />
+    <Compile Remove="Repositories\IAccountRepository.cs" />
+    <Compile Remove="Repositories\ICustomerRepository.cs" />
+    <Compile Remove="Repositories\ITransactionRepository.cs" />
+    <Compile Remove="Repositories\TransactionRepository - Copy.cs" />
+    <Compile Remove="Repositories\TransactionRepository.cs" />
+    <Compile Remove="Services\IAccountService.cs" />
+    <Compile Remove="Services\ICustomerService.cs" />
+    <Compile Remove="Services\IServices.cs" />
+    <Compile Remove="Services\ITransactionService.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.16" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.7" />
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.22.1" />
+    <PackageReference Include="MongoDB.Driver" Version="3.4.2" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.0.4" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+</Project>
